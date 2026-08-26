@@ -1,5 +1,7 @@
 # Tiny Terminal Games
 
+A collection of small terminal games.
+
 Two dependency-free games for a quiet terminal break:
 
 - **Glowgrid** — endlessly generated Lights Out puzzles.
